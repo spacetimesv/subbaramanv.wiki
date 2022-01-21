@@ -1,5 +1,5 @@
 # The Obesity code
-# ## Jason Fung
+## Jason Fung
 
 Happened to read one of the most influential book (not that I have put to practice yet) but wanted to share some key insights/ most of these are very well known but thought worth sharing anyways. Please do read the book for a complete full take on the subject.
 * - very good analysis of what causes weight gain and how does things work
